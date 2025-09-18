@@ -1,0 +1,41 @@
+class Student:
+	def --init--(self, name = None, age = 10, score = 0 ):
+	self.name = name
+	self.age = age
+	self.grade = score
+	
+
+	def get_detail():
+		return f"this will display student details..{self.name}\n Age: {self.age}\nGrade: {self.score}"
+		
+		
+#Because of the keyword Argument or default argument all the new object are not regid it is flexible.
+student1 = Student("sodeeq", 50) 
+student2 = Student("baseat")
+student2 = Student("feyi", 48, 2)
+student3 = Student()
+print(student1.get_details())
+
+
+
+
+
+
+# under clarification.
+class Student:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = self.set_age(age)
+        
+        def set_age(self, age):
+            if age < 5:
+                raise ValueError('Age must be at least 5')
+            self.age = age
+            
+        def get_age(self):
+            return self.age
+                        
+s1 = Student('John', 7)
+print(s1.age)
+
+#incorrect format.
